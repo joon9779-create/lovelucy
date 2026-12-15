@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>든든길(가칭) 베타 - 터프츠 수의대 한인 생활 지도</title>
+<title>Love Lucy 베타 - 터프츠 수의대 한인 생활 지도</title>
 <meta name="robots" content="noindex">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='11' fill='%231d3f5c'/%3E%3Cpath d='M24 8c-6.6 0-11.5 5-11.5 11.2 0 8 11.5 20.8 11.5 20.8s11.5-12.8 11.5-20.8C35.5 13 30.6 8 24 8z' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -317,7 +317,7 @@ dl.gl{margin:0}dl.gl dt{font-weight:900;margin-top:10px}dl.gl dd{margin:2px 0 0;
 <body>
 <div id="app">
   <header id="top">
-    <button id="brandbtn" data-act="brand" aria-label="든든길 처음으로">든든길</button>
+    <button id="brandbtn" data-act="brand" aria-label="Love Lucy 처음으로">Love Lucy</button>
     <h1 id="title">지도</h1>
     <button id="emgbtn" data-act="emergency" aria-label="긴급 도움 열기"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l10 18H2z"/><path d="M12 10v5"/><path d="M12 18.5v.01"/></svg>긴급</button>
     <button id="morebtn" data-act="settings" aria-label="설정·정보"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></svg></button>
@@ -363,8 +363,8 @@ dl.gl{margin:0}dl.gl dt{font-weight:900;margin-top:10px}dl.gl dd{margin:2px 0 0;
   <div id="csheet" hidden></div>
   <div id="toast" hidden role="status"></div>
   <div id="onboard" hidden>
-    <svg viewBox="0 0 48 48" width="72" height="72" role="img" aria-label="든든길"><rect width="48" height="48" rx="11" fill="#1d3f5c"/><path d="M24 8c-6.6 0-11.5 5-11.5 11.2 0 8 11.5 20.8 11.5 20.8s11.5-12.8 11.5-20.8C35.5 13 30.6 8 24 8z" fill="#fff"/><path d="M24 13.5l1.9 3.9 4.3.6-3.1 3 .7 4.3-3.8-2-3.8 2 .7-4.3-3.1-3 4.3-.6z" fill="#c2410c"/></svg>
-    <h1>든든길 <span style="font-size:14px;font-weight:700">(가칭)</span></h1>
+    <svg viewBox="0 0 48 48" width="72" height="72" role="img" aria-label="Love Lucy"><rect width="48" height="48" rx="11" fill="#1d3f5c"/><path d="M24 8c-6.6 0-11.5 5-11.5 11.2 0 8 11.5 20.8 11.5 20.8s11.5-12.8 11.5-20.8C35.5 13 30.6 8 24 8z" fill="#fff"/><path d="M24 13.5l1.9 3.9 4.3.6-3.1 3 .7 4.3-3.8-2-3.8 2 .7-4.3-3.1-3 4.3-.6z" fill="#c2410c"/></svg>
+    <h1>Love Lucy</h1>
     <p class="lead">낯선 곳에서도 든든하게.<br>맛집·병원·마트·할 일까지 한 곳에.</p>
     <button class="btn pri" data-act="setuser" data-v="student">나는 따님(학생)이에요</button>
     <button class="btn p2" data-act="setuser" data-v="parent">나는 부모님이에요</button>
@@ -6059,7 +6059,7 @@ function render(){
  if(S.screen==='safe'&&S.law){const c=lawCard(S.law);if(c)t=c.title}
  $('title').textContent=t;
  const back=(S.screen==='set')||(S.screen==='safe'&&S.law);
- const b=$('brandbtn');b.classList.toggle('back',back);b.innerHTML=back?ic('left',24):'든든길';b.setAttribute('aria-label',back?'뒤로':'든든길 처음으로');
+ const b=$('brandbtn');b.classList.toggle('back',back);b.innerHTML=back?ic('left',24):'Love Lucy';b.setAttribute('aria-label',back?'뒤로':'Love Lucy 처음으로');
  document.querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-selected',String(x.dataset.v===S.screen)));
  applyFont();
  if(S.screen==='map')renderMapScreen();
@@ -6442,7 +6442,7 @@ function renderSettings(){
  let h=`<div class="pad"><h2 style="font-size:calc(20px*var(--fs))">설정·정보</h2>
  <div class="sec" style="margin-top:12px"><h3>사용자 유형</h3><button class="rad" role="radio" aria-checked="${u==='student'}" data-act="setuser2" data-v="student"><i></i>나는 따님(학생)이에요</button><button class="rad" role="radio" aria-checked="${u==='parent'}" data-act="setuser2" data-v="parent"><i></i>나는 부모님이에요</button></div>
  <div class="sec"><h3>글자 크기</h3><button class="rad" role="radio" aria-checked="${!big}" data-act="setfont" data-v="0"><i></i>보통</button><button class="rad" role="radio" aria-checked="${big}" data-act="setfont" data-v="1"><i></i>크게</button></div>
- <div class="sec"><h3>앱 이름</h3><p class="small">든든길(가칭). 정식 이름은 정하는 중이에요.</p></div>
+ <div class="sec"><h3>앱 이름</h3><p class="small">Love Lucy</p></div>
  <div class="sec"><h3>데이터 기준일</h3><p class="small">정보 확인일 ${ASOF}. 갱신 주기: ${esc(GUIDE.meta.refresh)}.</p><p class="small" style="margin-top:4px">보이는 장소 ${PLACES.length}곳 (확인된 곳만${SHOW_UNVERIFIED?' 아님: 확인 필요 포함':''}). 전체 자료 ${RAW.length}곳.</p></div>
  <div class="sec"><h3>표시 설명</h3><div class="stack"><div>${tagExpert()} <small>변호사·세무사·국제학생처 확인이 필요한 내용이에요.</small></div><div>${tagAddr()} <small>주소가 확실하지 않아요. 방문 전 구글맵으로 확인하세요.</small></div><div>${tagYear()} <small>학교 페이지에 연도가 없어요.</small></div>${SHOW_UNVERIFIED?`<div>${tagNeed()} <small>공식 출처로 확인하지 못했어요.</small></div>`:'<small>이 앱은 출처로 확인된 정보만 보여 줘요.</small>'}</div></div>
  <div class="sec"><h3>체크 표시</h3><button class="btn block plain" style="margin-top:6px" data-act="resetchecks">체크 초기화</button></div>
